@@ -1,0 +1,196 @@
+# =====================================
+# 1-DARS: PYTHON NIMA?
+# =====================================
+# Python - oddiy va kuchli dasturlash tili
+
+print("Python boshlandi")
+
+# =====================================
+# 2-DARS: O'ZGARUVCHILAR
+# =====================================
+
+ism = "Humoyun"
+yosh = 20
+
+print(ism, yosh)
+
+# =====================================
+# 3-DARS: DATA TYPES
+# =====================================
+
+text = "Hello"     # str
+number = 10        # int
+decimal = 3.14     # float
+is_true = True     # bool
+
+print(type(text))
+
+# =====================================
+# 4-DARS: INPUT / OUTPUT
+# =====================================
+
+# name = input("Ismingiz: ")
+# print("Salom", name)
+
+# =====================================
+# 5-DARS: OPERATORS
+# =====================================
+
+a = 5
+b = 3
+
+print(a + b)
+print(a > b)
+
+# =====================================
+# 6-DARS: IF ELSE
+# =====================================
+
+if yosh > 18:
+    print("Katta")
+else:
+    print("Kichik")
+
+# =====================================
+# 7-DARS: LOOPS
+# =====================================
+
+for i in range(5):
+    print("Loop:", i)
+
+# =====================================
+# 8-DARS: FUNCTION
+# =====================================
+
+def salom():
+    print("Salom!")
+
+salom()
+
+# =====================================
+# 9-DARS: LIST
+# =====================================
+
+sonlar = [1, 2, 3]
+sonlar.append(4)
+
+print(sonlar)
+
+# =====================================
+# 10-DARS: TUPLE
+# =====================================
+
+tuple_data = (1, 2, 3)
+print(tuple_data)
+
+# =====================================
+# 11-DARS: SET
+# =====================================
+
+set_data = {1, 2, 2, 3}
+print(set_data)
+
+# =====================================
+# 12-DARS: DICTIONARY
+# =====================================
+
+user = {
+    "name": "Ali",
+    "age": 25
+}
+
+print(user["name"])
+
+# =====================================
+# 13-DARS: STRING METHODS
+# =====================================
+
+text = "hello world"
+print(text.upper())
+print(text.split())
+
+# =====================================
+# 14-DARS: LIST COMPREHENSION
+# =====================================
+
+kvadratlar = [x*x for x in range(5)]
+print(kvadratlar)
+
+# =====================================
+# 15-DARS: FILE BILAN ISHLASH
+# =====================================
+
+with open("test.txt", "w") as f:
+    f.write("Salom fayl")
+
+# =====================================
+# 16-DARS: TRY EXCEPT
+# =====================================
+
+try:
+    print(10 / 0)
+except:
+    print("Xatolik yuz berdi")
+
+# =====================================
+# 17-DARS: CLASS (OOP)
+# =====================================
+
+class User:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def info(self):
+        print(self.name, self.age)
+
+u1 = User("Ali", 25)
+u1.info()
+
+# =====================================
+# 18-DARS: MODULE
+# =====================================
+
+import math
+print(math.sqrt(16))
+
+# =====================================
+# 19-DARS: PIP (TASHQI KUTUBXONA)
+# =====================================
+# pip install requests
+
+# =====================================
+# 20-DARS: API (REQUESTS)
+# =====================================
+
+# import requests
+# res = requests.get("https://jsonplaceholder.typicode.com/users")
+# print(res.json())
+
+# =====================================
+# MINI PROJECT: ODDIY CALCULATOR
+# =====================================
+
+def calculator(a, b, amal):
+    if amal == "+":
+        return a + b
+    elif amal == "-":
+        return a - b
+    elif amal == "*":
+        return a * b
+    elif amal == "/":
+        return a / b
+    else:
+        return "Noto‘g‘ri amal"
+
+print(calculator(5, 3, "+"))
+
+# =====================================
+# BONUS: BEST PRACTICE
+# =====================================
+"""
+1. Kodni toza yoz
+2. Funksiyalarga bo‘l
+3. Exception ishlat
+4. OOP o‘rgan
+"""
